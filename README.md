@@ -31,7 +31,6 @@ O projeto está organizado nos seguintes arquivos:
 
 ## Como compilar
 
-Utilizando o GCC, execute o seguinte comando no terminal:
 
 ```bash
 gcc main.c lista.c -o organizador
@@ -39,7 +38,6 @@ gcc main.c lista.c -o organizador
 
 ## Como executar
 
-Após a compilação, execute o programa com o comando:
 
 ```bash
 ./organizador
