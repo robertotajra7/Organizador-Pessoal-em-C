@@ -29,3 +29,19 @@ O projeto está organizado nos seguintes arquivos:
 * `lista.c` – implementação das operações sobre a lista;
 * `main.c` – aplicação principal e menus de interação com o usuário.
 
+## Como compilar
+
+Utilizando o GCC, execute o seguinte comando no terminal:
+
+```bash
+gcc main.c lista.c -o organizador
+```
+
+## Como executar
+
+Após a compilação, execute o programa com o comando:
+
+```bash
+./organizador
+```
+
